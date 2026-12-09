@@ -6,6 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Auditoría de calidad y seguridad de software para equipos en Latinoamérica.">
     <title>Valhalla | Auditoría de software</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
@@ -13,7 +16,25 @@
     <header class="site-header" id="home">
         <a class="logo" href="#home">Valhalla.</a>
 
-        <nav aria-label="Navegación principal">
+        <details class="mobile-menu">
+            <summary>
+                <span aria-hidden="true">☰</span>
+                <span>Menú</span>
+            </summary>
+
+            <nav aria-label="Navegación móvil">
+                <ul class="nav-list">
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#faq">Preguntas</a></li>
+                    <li><a href="#testimonials">Testimonios</a></li>
+                    <li><a href="#pricing">Precios</a></li>
+                </ul>
+            </nav>
+        </details>
+
+        <nav class="desktop-menu" aria-label="Navegación principal">
             <ul class="nav-list">
                 <li><a href="#home">Inicio</a></li>
                 <li><a href="#about">Nosotros</a></li>
@@ -70,14 +91,37 @@
 
             <ul class="services-list">
                 <li>
+                    <span class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 16V4"></path>
+                            <path d="m7 9 5-5 5 5"></path>
+                            <path d="M4 20h16"></path>
+                        </svg>
+                    </span>
                     <h3>Publicación</h3>
                     <p>Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
                 </li>
                 <li>
+                    <span class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="9"></circle>
+                            <path d="M12 7v5l3 2"></path>
+                        </svg>
+                    </span>
                     <h3>Analítica</h3>
                     <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
                 </li>
                 <li>
+                    <span class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="9"></circle>
+                            <path d="M8 12h8"></path>
+                            <path d="M12 8v8"></path>
+                        </svg>
+                    </span>
                     <h3>Acompañamiento</h3>
                     <p>Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
                 </li>
