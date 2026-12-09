@@ -10,6 +10,15 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
+    <script>
+        tailwind.config = {
+            corePlugins: {
+                preflight: false
+            }
+        };
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
 <body>
@@ -126,6 +135,193 @@
                     <p>Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
                 </li>
             </ul>
+        </section>
+
+        <section id="pricing" aria-labelledby="pricing-title" class="pricing-section">
+
+            <div class="max-w-6xl mx-auto px-6 py-20">
+
+                <div class="text-center mb-14">
+
+                    <span class="section-label">
+                        Nuestros planes
+                    </span>
+
+                    <h2 id="pricing-title" class="text-3xl md:text-5xl font-bold mt-4 mb-5"
+                        style="color: var(--color-text);">
+
+                        Precios transparentes para crecer
+                    </h2>
+
+                    <p class="text-base md:text-lg max-w-2xl mx-auto" style="color: var(--color-muted);">
+
+                        Elige el plan que mejor se adapte a las necesidades
+                        de tu equipo y mantén tu software seguro y confiable.
+
+                    </p>
+
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                    <article class="rounded-3xl p-8 flex flex-col" style="background-color: var(--color-surface);">
+
+                        <h3 class="text-2xl font-bold mb-3" style="color: var(--color-text);">
+                            Básico
+                        </h3>
+
+                        <p class="mb-6" style="color: var(--color-muted);">
+                            Ideal para proyectos pequeños que necesitan
+                            una revisión inicial.
+                        </p>
+
+                        <p class="text-4xl font-bold mb-2" style="color: var(--color-text);">
+                            $40
+                            <span class="text-base font-normal" style="color: var(--color-muted);">
+                                USD / mes
+                            </span>
+                        </p>
+
+                        <p class="text-sm mb-8" style="color: var(--color-muted);">
+                            Por repositorio
+                        </p>
+
+                        <ul class="space-y-4 mb-10 flex-grow">
+
+                            <li style="color: var(--color-text);">
+                                ✓ Auditoría de un repositorio
+                            </li>
+
+                            <li style="color: var(--color-text);">
+                                ✓ Detección de errores básicos
+                            </li>
+
+                            <li style="color: var(--color-text);">
+                                ✓ Informe de resultados
+                            </li>
+
+                        </ul>
+
+                        <a href="#faq"
+                            class="block text-center rounded-full py-3 font-semibold border transition-colors hover:opacity-80"
+                            style="color: var(--color-accent); border-color: var(--color-accent);">
+
+                            Elegir Básico
+
+                        </a>
+
+                    </article>
+
+
+                    <article class="rounded-3xl p-8 flex flex-col relative border-2 md:scale-105"
+                        style="background-color: var(--color-surface); border-color: var(--color-accent);">
+
+                        <span
+                            class="absolute -top-4 left-1/2 -translate-x-1/2 rounded-full px-5 py-2 text-sm font-bold whitespace-nowrap"
+                            style="background-color: var(--color-accent); color: var(--color-background);">
+
+                            Más popular
+
+                        </span>
+
+                        <h3 class="text-2xl font-bold mb-3" style="color: var(--color-text);">
+                            Pro
+                        </h3>
+
+                        <p class="mb-6" style="color: var(--color-muted);">
+                            Para equipos que necesitan análisis
+                            más completos y seguimiento continuo.
+                        </p>
+
+                        <p class="text-4xl font-bold mb-2" style="color: var(--color-accent);">
+                            $70
+                            <span class="text-base font-normal" style="color: var(--color-muted);">
+                                USD / mes
+                            </span>
+                        </p>
+
+                        <p class="text-sm mb-8" style="color: var(--color-muted);">
+                            Por repositorio
+                        </p>
+
+                        <ul class="space-y-4 mb-10 flex-grow">
+
+                            <li style="color: var(--color-text);">
+                                ✓ Auditorías avanzadas de código
+                            </li>
+
+                            <li style="color: var(--color-text);">
+                                ✓ Detección de vulnerabilidades
+                            </li>
+
+                            <li style="color: var(--color-text);">
+                                ✓ Recomendaciones y seguimiento
+                            </li>
+
+                        </ul>
+
+                        <a href="#faq"
+                            class="block text-center rounded-full py-3 font-bold transition-colors hover:opacity-80"
+                            style="background-color: var(--color-accent); color: var(--color-background);">
+
+                            Elegir Pro
+
+                        </a>
+
+                    </article>
+
+                    <article class="rounded-3xl p-8 flex flex-col" style="background-color: var(--color-surface);">
+
+                        <h3 class="text-2xl font-bold mb-3" style="color: var(--color-text);">
+                            Empresa
+                        </h3>
+
+                        <p class="mb-6" style="color: var(--color-muted);">
+                            Para organizaciones que requieren
+                            acompañamiento especializado.
+                        </p>
+
+                        <p class="text-4xl font-bold mb-2" style="color: var(--color-text);">
+                            $110
+                            <span class="text-base font-normal" style="color: var(--color-muted);">
+                                USD / mes
+                            </span>
+                        </p>
+
+                        <p class="text-sm mb-8" style="color: var(--color-muted);">
+                            Por repositorio
+                        </p>
+
+                        <ul class="space-y-4 mb-10 flex-grow">
+
+                            <li style="color: var(--color-text);">
+                                ✓ Auditorías integrales
+                            </li>
+
+                            <li style="color: var(--color-text);">
+                                ✓ Análisis de seguridad avanzado
+                            </li>
+
+                            <li style="color: var(--color-text);">
+                                ✓ Acompañamiento especializado
+                            </li>
+
+                        </ul>
+
+                        <a href="#faq"
+                            class="block text-center rounded-full py-3 font-semibold border transition-colors hover:opacity-80"
+                            style="color: var(--color-accent); border-color: var(--color-accent);">
+
+                            Elegir Empresa
+
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
         </section>
 
         <section class="faq" id="faq" aria-labelledby="faq-title">
