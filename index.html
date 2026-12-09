@@ -16,7 +16,25 @@
     <header class="site-header" id="home">
         <a class="logo" href="#home">Valhalla.</a>
 
-        <nav aria-label="Navegación principal">
+        <details class="mobile-menu">
+            <summary>
+                <span aria-hidden="true">☰</span>
+                <span>Menú</span>
+            </summary>
+
+            <nav aria-label="Navegación móvil">
+                <ul class="nav-list">
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#faq">Preguntas</a></li>
+                    <li><a href="#testimonials">Testimonios</a></li>
+                    <li><a href="#pricing">Precios</a></li>
+                </ul>
+            </nav>
+        </details>
+
+        <nav class="desktop-menu" aria-label="Navegación principal">
             <ul class="nav-list">
                 <li><a href="#home">Inicio</a></li>
                 <li><a href="#about">Nosotros</a></li>
