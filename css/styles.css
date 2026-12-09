@@ -787,3 +787,12 @@ main>section,
 .site-footer {
     padding-inline: max(1.25rem, calc((100% - 75rem) / 2));
 }
+
+.pricing-section {
+    background-color: var(--color-background);
+    padding: 40px 0;
+}
+
+.pricing-section .section-label {
+    display: inline-block;
+}
