@@ -114,7 +114,7 @@ input {
     padding: 0.25rem 0;
 }
 
-.mobile-menu:not([open]) > nav {
+.mobile-menu:not([open])>nav {
     display: none;
 }
 
@@ -620,9 +620,11 @@ input {
 }
 
 .testimonials-list {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
+    display: flex;
     gap: 1rem;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+    scroll-snap-type: x mandatory;
 }
 
 .testimonial-card {
@@ -631,6 +633,8 @@ input {
     gap: 1rem;
 
     min-width: 0;
+    flex: 0 0 88%;
+    scroll-snap-align: start;
     padding: 1.25rem;
 
     border: 1px solid transparent;
@@ -709,12 +713,21 @@ input {
     }
 
     .testimonials-list {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        overflow: visible;
         gap: 1.25rem;
     }
 
     .testimonial-card {
         padding: 1.5rem;
+    }
+
+}
+
+@media (min-width: 64rem) {
+    .testimonials-list {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
 
